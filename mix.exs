@@ -18,6 +18,8 @@ defmodule CodeExercises.MixProject do
   end
 
   defp deps do
-    []
+    [
+      {:benchee, "~> 1.3", only: :dev}
+    ]
   end
 end

@@ -5,7 +5,7 @@ defmodule UserRegistration do
   # ## Challenge 1: Refactor Nested Conditionals
 
   # Refactor the following function to idiomatic Elixir. The behavior must remain identical.
-  # All tests (see below) must pass.
+  # All tests must pass.
   def register(params) do
     if params[:email] != nil and params[:email] != "" do
       if String.contains?(params[:email], "@") do
