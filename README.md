@@ -32,10 +32,11 @@ Optimize a data processing pipeline to handle millions of records efficiently us
 ```bash
 # Run all tests
 mix test
+```
 
-# Run specific test file
-mix test test/first_test.exs
+## Running Benchmarks
 
-# Run with detailed output
-mix test --trace
+```bash
+# Run memory benchmark for Challenge 3
+mix run bench/third_bench.exs
 ```
